@@ -1,0 +1,9 @@
+{
+  "impact_power_outage": "power.{0,8}(out|cut|off|gone)|no power|esb|without power|lost power",
+  "impact_fallen_tree": "tree.{0,10}(down|fell|fall|fallen)|fallen tree|blown.{0,5}tree",
+  "impact_flooding": "flood|submerge|underwater|water.{0,8}rising",
+  "impact_roof_damage": "roof.{0,10}(off|damage|gone|tiles)|tiles.{0,8}off",
+  "impact_road_blocked": "road.{0,10}(block|clos|impass)|route.{0,8}clos",
+  "impact_transport_hit": "(flight|train|bus|luas|tram|ferry).{0,15}(cancel|delay|suspend|halt)",
+  "impact_injury_death": "\\b(injured|injur(?:y|ies)|hospitalis|hospitaliz|fatalit|fatally|(?:man|woman|men|women|person|people|driver|pedestrian|worker|child|teen|boy|girl|pensioner|motorist|someone)\\s+(?:was |were |has |have |had )?(?:killed|died|dead)|(?:killed|died|dead)\\s+(?:by|when|after|following|during|in the storm|due to)|death toll|storm[- ]related death|fatal(?:ity|ities| accident| crash)|casualties)"
+}
