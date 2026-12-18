@@ -1,0 +1,45 @@
+{
+  "evaluation_order": [
+    "historical",
+    "hypothetical",
+    "advisory",
+    "hearsay",
+    "indirect_data",
+    "humour"
+  ],
+  "post_onset_impact_keyword_pool": 1540,
+  "retained_candidates": 1133,
+  "removed_by_rules_total": 407,
+  "rules": {
+    "historical": {
+      "removed_count": 96,
+      "removed_pct_of_1540": 6.2,
+      "regex": "\\b(ophelia|debbie|eunice|darragh|ciaran|1998|1999|2017|2011|tsunami|earthquake|fukushima|katrina|hurricane sandy|last (storm|year|time)|previous storm|back in|back then|years ago|in \\d{4})\\b"
+    },
+    "hypothetical": {
+      "removed_count": 161,
+      "removed_pct_of_1540": 10.5,
+      "regex": "\\b(what are the chances|likelihood|will (there|it|power|we)|going to (be|lose|have)|do you think|anyone (else|know|think)|is (there|it going|power going)|how long (will|does|until)|when will|expect|wonder|predict|forecast|probably|does anyone|should (i|we)|what (would|if)|likely to|chance (of|that|ye)|big chance|might lose|hope (there|its|it|no)|where are you located|no power cuts|nothing major|people will be|nearly certain|could be the worst)\\b"
+    },
+    "advisory": {
+      "removed_count": 63,
+      "removed_pct_of_1540": 4.1,
+      "regex": "\\b(esb workers|stay (safe|inside|home)|do not (go|travel|approach)|reminder|red (alert|warning)|met office|met eireann|be careful|stay away|advice|prepare|tips|how to|engineers will|restoration|reconnect|power check|check the (esb|power|outage)|do not approach fallen|esb will be busy|esb lads are)\\b"
+    },
+    "hearsay": {
+      "removed_count": 43,
+      "removed_pct_of_1540": 2.8,
+      "regex": "\\b(heard (that|there)|apparently|people (say|are saying|out|seem)|someone (said|told|posted)|according to|as per|theres people|judging from|looks like|seems (like|to be)|guessing|i assume|rte (says|report)|irish rail (says|announced))\\b"
+    },
+    "indirect_data": {
+      "removed_count": 40,
+      "removed_pct_of_1540": 2.6,
+      "regex": "\\b(outage map|power check|esb (map|site|check|networks)|powercheck|nienetworks|going by the|the map (is|shows)|look(ing)? at the map)\\b"
+    },
+    "humour": {
+      "removed_count": 4,
+      "removed_pct_of_1540": 0.3,
+      "regex": "\\b(petition|rename|power rangers|superheroes|jokes?|meme|ironic|sarcas|tongue.in.cheek|what if we|imagine if|someone should|can we call|they should call|i think we should|proposal for|would be class|would be brilliant|classic ireland|only in ireland)\\b"
+    }
+  }
+}
