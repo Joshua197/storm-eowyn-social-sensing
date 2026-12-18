@@ -1,0 +1,6 @@
+audit,stratum,population_N,sample_n,rng_seed,count_1,count_0,count_u,strict_positive_pct,wilson_95_ci,liberal_positive_pct
+impact_post_onset_200,retained_candidate,1133,100,20250124,65,33,2,65.0,55.3--73.6,67.0
+impact_post_onset_200,rule_excluded_keyword,407,50,20250124,32,17,1,64.0,50.1--75.9,66.0
+impact_post_onset_200,post_onset_no_impact_keyword,2737,50,20252149,27,23,0,54.0,40.4--67.0,54.0
+location_roi_150,geocoded_candidate,167,50,20250427,50,0,0,100.0,92.9--100.0,100.0
+location_roi_150,geocoded_other_storm,658,100,20250427,95,5,0,95.0,88.8--97.8,95.0
