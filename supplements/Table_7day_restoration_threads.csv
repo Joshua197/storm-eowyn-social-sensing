@@ -1,0 +1,8 @@
+date_utc,days_since_landfall,esb_customers_off_thousands,power_outage_threads,utility_disruption_threads,nonpower_physical_damage_threads,total_storm_records
+2025-01-24,0,625,45,57,32,1543
+2025-01-25,1,402,36,41,15,566
+2025-01-26,2,278,41,44,10,593
+2025-01-27,3,204,30,34,6,542
+2025-01-28,4,168,22,29,5,267
+2025-01-29,5,133,24,31,5,300
+2025-01-30,6,86,13,19,7,255
