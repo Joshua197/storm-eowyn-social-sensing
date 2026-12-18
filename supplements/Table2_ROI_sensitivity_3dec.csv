@@ -1,0 +1,16 @@
+Analysis,Locations,Posts,Candidates,OR,CI_95,p
+"Primary model, Eq. (1) (Republic of Ireland)",37,800,164,1.326,0.990--1.777,0.058
+Gust only,37,800,164,1.376,1.019--1.859,0.038
+Gust and urban indicator (omit log n),37,800,164,1.328,0.994--1.775,0.055
+Infrastructure & property candidates only (exclude casualty),37,800,158,1.368,1.009--1.854,0.044
+"Propagate 3-stratum empirical classification rates (2000 draws)",37,800,164,1.21,1.04--1.42,
+Impact-window posts only as denominator (k of n_imp),32,484,163,1.171,0.902--1.520,0.226
+Acute storm day only (24 January),16,178,47,1.442,0.791--2.630,0.209
+"Thread cluster bootstrap (252 threads, 2000 draws)",37,800,164,1.34,1.03--1.81,
+Each thread counted once per location (k_threads of n_threads),33,457,111,1.608,1.134--2.279,0.009
+Locations sharing a 0.25-deg ERA5 cell merged,34,800,164,1.323,0.979--1.788,0.067
+Aggregated to all 26 Republic counties (county-mean gust),26,825,167,1.472,1.003--2.161,0.048
+At least 5 posts per location,26,763,154,1.361,1.006--1.841,0.046
+At least 10 posts per location,16,690,136,1.372,0.925--2.034,0.106
+Without the Galway area,32,645,120,1.304,0.634--2.681,0.457
+Without Connacht,28,603,108,1.222,0.597--2.500,0.569
